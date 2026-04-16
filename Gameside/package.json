@@ -1,0 +1,11 @@
+{
+  "name": "netrunner-root-controller",
+  "version": "1.0.0",
+  "description": "Master Launcher for Netrunner Dungeon",
+  "main": "launcher.js",
+  "scripts": {
+    "start": "node launcher.js"
+  },
+  "author": "Gantar",
+  "license": "ISC"
+}

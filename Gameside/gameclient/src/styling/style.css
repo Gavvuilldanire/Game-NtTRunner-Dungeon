@@ -1,0 +1,322 @@
+/* Import Font Pixel Modern */
+@import url('https://fonts.googleapis.com/css2?family=VT323&display=swap');
+
+/* Reset & Global Body */
+body {
+    margin: 0;
+    padding: 0;
+    background: #050505; /* Dasar Hitam Infiltrasi */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'VT323', monospace;
+    overflow: hidden;
+}
+
+/* Container Utama */
+.menu-screen {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+    background-color: #1a1a1b; /* Warna Dasar Industrial */
+    color: #e0e0e0;
+}
+
+/* Kotak Pixel (Brutalist Style) */
+.pixel-box {
+    border: 4px solid #37474f; 
+    padding: 30px;
+    width: 450px;
+    background-color: #263238; 
+    box-shadow: 10px 10px 0px #101518;
+    text-align: center;
+}
+
+/* Judul Utama */
+.title {
+    font-size: 42px;
+    color: #80cbc4; /* Teal Accent */
+    margin: 0 0 20px 0;
+}
+
+/* Dashboard Statistik */
+.dashboard {
+    background-color: #1d262b;
+    padding: 15px;
+    border: 2px solid #37474f; 
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.stat-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 20px;
+}
+
+.online { color: #ff7043; } /* Orange Accent */
+.score-val { color: #ffcc80; } /* Gold Accent */
+
+/* Form Input */
+.input-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input {
+    padding: 12px;
+    font-size: 24px;
+    background-color: #1d262b;
+    color: #80cbc4;
+    border: 2px solid #4db6ac;
+    outline: none;
+    font-family: 'VT323', monospace;
+    text-align: center;
+}
+
+/* Tombol Utama */
+button {
+    padding: 15px;
+    font-size: 20px;
+    background-color: #26a69a;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    font-family: 'VT323', monospace;
+    box-shadow: 0px 4px 0px #00695c;
+    transition: transform 0.1s, box-shadow 0.1s;
+}
+
+button:active {
+    transform: translateY(2px);
+    box-shadow: 0px 2px 0px #00695c;
+}
+
+/* HUD Game (Saat Bermain) */
+.hud {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #263238;
+    color: #e0e0e0;
+    padding: 10px 20px;
+    border: 3px solid #37474f;
+    border-bottom: none;
+    font-size: 24px;
+}
+
+.abort-btn {
+    background-color: transparent;
+    color: #ff5252;
+    border: 2px solid #ff5252;
+    cursor: pointer;
+    padding: 2px 10px;
+    font-family: 'VT323', monospace;
+    box-shadow: none;
+}
+
+.abort-btn:hover {
+    background-color: rgba(255, 82, 82, 0.1);
+}
+
+/* Container Game */
+#game-container {
+    border: 3px solid #37474f;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+/* Auth Specific Styling */
+.auth-container {
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #0d1117; /* Warna gelap ala GitHub */
+}
+
+.auth-card {
+    background: #161b22;
+    border: 1px solid #30363d;
+    padding: 40px;
+    width: 380px;
+    border-radius: 12px; /* Lebih halus, nggak kaku */
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.auth-title {
+    color: #58a6ff;
+    font-size: 28px;
+    font-family: 'Segoe UI', sans-serif; /* Pake font normal biar modern */
+    font-weight: 800;
+    margin-bottom: 5px;
+}
+
+.auth-subtitle {
+    color: #8b949e;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.auth-input {
+    background: #0d1117;
+    border: 1px solid #30363d;
+    color: #c9d1d9;
+    padding: 14px;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+.auth-input:focus {
+    border-color: #58a6ff;
+}
+
+.auth-button {
+    background: #238636;
+    color: #ffffff;
+    border: none;
+    padding: 14px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.auth-button:hover {
+    background: #2ea043;
+}
+
+.auth-switch {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    color: #8b949e;
+    font-size: 14px;
+}
+
+.auth-switch span {
+    cursor: pointer;
+    padding-bottom: 4px;
+}
+
+.auth-switch span.active {
+    color: #58a6ff;
+    border-bottom: 2px solid #58a6ff;
+}
+
+.error-box {
+    background: rgba(248, 81, 73, 0.1);
+    color: #f85149;
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    font-size: 13px;
+    border: 1px solid rgba(248, 81, 73, 0.4);
+}
+
+/* Dashboard Card Extra */
+.dashboard-card {
+    width: 420px !important;
+}
+
+.stats-container {
+    background: #0d1117;
+    border: 1px solid #30363d;
+    border-radius: 6px;
+    padding: 20px;
+    margin-bottom: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    text-align: left;
+}
+
+.stat-item {
+    display: flex;
+    justify-content: space-between;
+    font-size: 16px;
+    border-bottom: 1px solid #21262d;
+    padding-bottom: 8px;
+}
+
+.stat-label { color: #8b949e; }
+.stat-value { color: #c9d1d9; }
+.highlight { color: #58a6ff; font-weight: bold; }
+.score-text { color: #ffcc80; }
+
+.logout-button {
+    background: transparent;
+    color: #f85149;
+    border: 1px solid #f85149;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-family: inherit;
+    margin-top: 5px;
+    transition: 0.2s;
+}
+
+.logout-button:hover {
+    background: rgba(248, 81, 73, 0.1);
+}
+
+/* Gameplay HUD Layout */
+.game-layout {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.game-hud {
+    width: 800px;
+    background: #161b22;
+    border: 1px solid #30363d;
+    border-bottom: none;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 8px 8px 0 0;
+}
+
+.hud-info {
+    display: flex;
+    gap: 40px;
+    color: #c9d1d9;
+    font-size: 18px;
+    font-family: 'VT323', monospace;
+}
+
+.abort-button {
+    background: #f85149;
+    color: white;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: inherit;
+    font-weight: bold;
+}
+
+#game-container {
+    border: 1px solid #30363d;
+    border-radius: 0 0 8px 8px;
+    overflow: hidden;
+}
